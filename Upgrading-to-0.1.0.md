@@ -38,4 +38,5 @@ The `sprintSuccess` and `sprintFailure` functions have been replaced with `sprin
 * WebSocketEvent.Message now passes in a String, not a Response Object
 * `shouldRetry` is now called from both onError and onDisconnect to check if it should retry the connction
 * `shouldRetry` now takes a single argument, `RetryReason`
+* `shouldRetry` is now called both before `doRetry()` and inside before `connect()` in case any outside state has changed during the sleep
 
