@@ -32,3 +32,8 @@ The `sprintSuccess` and `sprintFailure` functions have been replaced with `sprin
 
 
 ## Upgrading to 0.1.0 for WebSockets
+* WebSocketEvent is now a sealed class with Subclasses
+* WebSocketEvent.Message now passes in a String, not a Response Object
+* `shouldRetry` is now called from both onError and onDisconnect to check if it should retry the connction
+* `shouldRetry` now takes a single argument, `RetryReason`
+
